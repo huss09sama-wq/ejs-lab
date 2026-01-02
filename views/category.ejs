@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= categoryName %> | <%= restaurant.name %></title>
+</head>
+<body>
+    <%- include('./partials/nav') %>
+
+    <h1><%= categoryName %></h1>
+
+    <ul>
+        <% menuItems.forEach(item => { %>
+            <li>
+                <h3><%= item.name %></h3>
+                <p><strong>Price:</strong> $<%= item.price %></p>
+                <p><strong>Rating:</strong> <%= item.rating %> stars</p>
+                <p><strong>Details:</strong> <%= item.details %></p>
+                <hr>
+            </li>
+        <% }); %>
+    </ul>
+</body>
+</html>
